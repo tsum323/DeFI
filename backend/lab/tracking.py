@@ -55,6 +55,9 @@ class GitHub:
     def comment(self, number: int, text: str) -> None:
         self._req("POST", f"/issues/{number}/comments", {"body": text})
 
+    def close_issue(self, number: int) -> None:
+        self._req("PATCH", f"/issues/{number}", {"state": "closed"})
+
 
 def parse_issue(issue: dict, cfg) -> dict | None:
     """The ```track {...}``` block of an owner's issue, validated, or None."""
@@ -228,6 +231,14 @@ def sync(engine, cfg, scan: dict, scan_pools: dict, hours_by_pool: dict, gh: Git
             log_activity(engine, "tracking", "info", f"Позиция {r.pair} закрыта вами: итог ${m['net_usd']:+,.2f} "
                          f"(к хранению ${m['vs_hodl_usd']:+,.2f})")
             out["closed"] += 1
+        elif a["code"] in ("out_long", "review") and issue and issue["state"] == "open" and hist[-1].get("code") == a["code"]:
+            # If the position has been out of range / review for a while and no action was taken, close it and post final summary
+            gh.comment(r.issue_number, f"⏰ Заявка закрыта автоматически системой в связи с истечением срока/долгого нахождения вне диапазона.\n\nФинальный итог: стоимость ${m['value_usd']:,.2f}, комиссии ${m['fees_usd']:,.2f}, итог ${m['net_usd']:+,.2f}.")
+            gh.close_issue(r.issue_number)
+            vals.update(status="closed", closed_at=now)
+            log_activity(engine, "tracking", "info", f"Позиция {r.pair} закрыта автоматически: итог ${m['net_usd']:+,.2f}")
+            out["closed"] += 1
+            out["comments"] += 1
         with engine.begin() as c:
             c.execute(update(S.tracked_positions).where(S.tracked_positions.c.id == r.id).values(**vals))
         out["updated"] += 1
