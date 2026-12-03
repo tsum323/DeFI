@@ -1,16 +1,16 @@
 {
  "tables": {
   "activity": {
-   "rows": 13686,
-   "sha256": "7af984342cdba91bdfee672ca0fd998601a715d35753b96128f80a4d77ac6176"
+   "rows": 14113,
+   "sha256": "ac270b0290c31c341e43b039eead997043fd72a4debdb5f4815a80660dbff969"
   },
   "bot_history": {
-   "rows": 30,
-   "sha256": "59a904798aa2f0f17056ca315871ce46ff87fb5b9601b636c8ab7b608e9c9bb0"
+   "rows": 31,
+   "sha256": "23725840511c87616a1f8931d4a9d4f6b8c8941302c593d813a844b4d94a901b"
   },
   "bot_positions": {
-   "rows": 4,
-   "sha256": "2c8cb5d563cdbdeae6f8ac0ce040dcf5565cb158f5a610c11f39ec80331cf844"
+   "rows": 5,
+   "sha256": "bad37decee30aba0593cf943bc06e6ecd0281b1637854ae569ad9ed2fda9966c"
   },
   "datasets": {
    "rows": 43,
@@ -26,7 +26,7 @@
   },
   "forward_tests": {
    "rows": 18,
-   "sha256": "1ebac7a569d9397887cb7a6cc62310eac2a1ba6146688fb9d1936913c00ada2c"
+   "sha256": "e50acdb7fc281d0ff618c6a5c69f6723dc72efc8c22f62e0b0adf826e1a2a4f7"
   },
   "hypotheses": {
    "rows": 8,
@@ -42,15 +42,15 @@
   },
   "lab_state": {
    "rows": 10,
-   "sha256": "b9077ad1b3f61411f3eed6c7a364dd9e1aa793d0af44ac51584bd2ea64f65884"
+   "sha256": "3fb10871e92e77eba4a2e23616a1bdc58251ca2801565009ef58781de381c51b"
   },
   "lessons": {
    "rows": 0,
    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
   },
   "market_evaluations": {
-   "rows": 2866,
-   "sha256": "6bd3561845b4d3428761cf9d80d0b752901c92da198872c49d69ba41f92a6b38"
+   "rows": 2944,
+   "sha256": "35c4f91ec75a7032623f1ab91c3e6974402c1b6ef109faf6dd7183432cf970ca"
   },
   "opportunity_events": {
    "rows": 589,
@@ -58,35 +58,35 @@
   },
   "opportunity_rankings": {
    "rows": 1,
-   "sha256": "7ec0bf673113a5f6075d2380e1468eb053a31e65d68d38f483a36e0e580c7e7e"
+   "sha256": "9ad710a9860b274a72433a5ca062ec4f7afacb1cd7279d576519295d98d3a5e5"
   },
   "pool_hours": {
-   "rows": 20141,
-   "sha256": "8dc6cdda05c82730d8fe2173e4fa051b0e1c4042cf51762dc4435e9f1140a8fc"
+   "rows": 20596,
+   "sha256": "853cfcc2040627ff083fbcfceee58682302376bb4edd29a90e191ff3e4543003"
   },
   "portfolio_history": {
-   "rows": 30,
-   "sha256": "50bbd951222668a340f1f142dabdcd91d7f884a6bc4856ef51ba4281f19aff7a"
+   "rows": 31,
+   "sha256": "426feb5c23848bd8fed7c94f5e0485c7daf4f1386a217a9470468d425d306dde"
   },
   "portfolio_positions": {
-   "rows": 11,
-   "sha256": "dfc3e8bb33e10ae86b8c2c2b0c01c3a42e2aef7f8636ea93371a0b28ead1754a"
+   "rows": 13,
+   "sha256": "195a6ec8a1baa3950c6d89ddb6cf72d38825e7de295f53bddac035e2b68b8f04"
   },
   "scan_results": {
    "rows": 1,
-   "sha256": "bf4175cdd447f31e6bf505d3ea1f5c61fb020fb7b18286306b255793dd2f7e0f"
+   "sha256": "d2227cbf0a85c669e0047e60b7c03ccabf5905f6426eaf302582c64bfba0265f"
   },
   "scan_state": {
    "rows": 4,
-   "sha256": "bf2dc6b98463f7a4638e670f930f996d1fce8cd7874d092a58594c84db13cf44"
+   "sha256": "553281030f31e5827771379a5913821576236eda8473db4f2b374cb6f443a474"
   },
   "signal_events": {
-   "rows": 80,
-   "sha256": "a46e873b83e91060fa1921bc45466b73bb6ec425468407e5d32d735d2e5badce"
+   "rows": 120,
+   "sha256": "93c7a31bf7048eb5b4e90b701484a63b118e0714d05ddbb052fb062c322d1029"
   },
   "signals": {
-   "rows": 80,
-   "sha256": "0cd65d6318c47e26139f9b9b7c6adc3c8b31290e6393e64004cbd4b686e27efb"
+   "rows": 120,
+   "sha256": "9c04b3dec148f7e2f8a0410d272b78345ba7e38ea53adee76de74abfc4c979ea"
   },
   "strategies": {
    "rows": 1018,
@@ -94,7 +94,7 @@
   },
   "tracked_positions": {
    "rows": 2,
-   "sha256": "94fad32aed52827c514edbc0da3b2408c565ce3a7aeade192fa7d85624870f9f"
+   "sha256": "a7e3e8ce0237e8b683e8fdc164d54d8006895941802fbe38f25a6b1ae65b72df"
   },
   "validation_reports": {
    "rows": 936,
